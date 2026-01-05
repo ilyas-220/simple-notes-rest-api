@@ -1,0 +1,12 @@
+| Kategori     | Kode | Nama                  | Kapan Dipakai                                   |
+| ------------ | ---- | --------------------- | ----------------------------------------------- |
+| Success      | 200  | OK                    | GET berhasil, DELETE berhasil (dengan response) |
+| Success      | 201  | Created               | Data berhasil dibuat (POST)                     |
+| Success      | 204  | No Content            | DELETE berhasil (tanpa response body)           |
+| Client Error | 400  | Bad Request           | Data tidak valid, ID salah                      |
+| Client Error | 401  | Unauthorized          | Belum login / token tidak ada                   |
+| Client Error | 403  | Forbidden             | Tidak punya akses                               |
+| Client Error | 404  | Not Found             | Data / endpoint tidak ditemukan                 |
+| Client Error | 409  | Conflict              | Data duplikat / bentrok                         |
+| Server Error | 500  | Internal Server Error | Error di server (kode/file)                     |
+| Server Error | 503  | Service Unavailable   | Server down / maintenance                       |
